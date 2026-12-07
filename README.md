@@ -41,20 +41,15 @@
 </div>
 
 ---
-
 ## 🚀 Projects
 
 <div align="center">
 
-<a href="https://github.com/nirmalbw/ES">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirmalbw&repo=ES&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/nirmalbw/AI-ASSISTANT-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirmalbw&repo=AI-ASSISTANT-&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/nirmalbw/NSE-subscription-website">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirmalbw&repo=NSE-subscription-website&theme=tokyonight&hide_border=true" />
-</a>
+| Project | Description | Tech |
+|:---|:---|:---:|
+| 📂 [**ES**](https://github.com/nirmalbw/ES) | Embedded System practicals (7th Sem) | ![PDF](https://img.shields.io/badge/PDF-EC1C24?style=flat&logo=adobeacrobatreader&logoColor=white) |
+| 🤖 [**AI-ASSISTANT**](https://github.com/nirmalbw/AI-ASSISTANT-) | Personal AI assistant | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 📈 [**NSE Subscription Website**](https://github.com/nirmalbw/NSE-subscription-website) | Subscription web app | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
 
 </div>
 
@@ -64,8 +59,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nirmalbw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirmalbw&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nirmalbw&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nirmalbw&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=nirmalbw&theme=tokyonight&hide_border=true" />
 
